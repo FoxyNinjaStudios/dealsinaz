@@ -1,10 +1,10 @@
 ---
 slug: friends-please-don-t-shop-on-cyber-monday-without-doing-this
-title: Please Don't Shop on Cyber Monday Without Doing This First (Plus Earn $50)!
+title: Please Don't Shop on Cyber Monday Without Starting This Money Saving Habit (Plus Earn $50)!
 date: 2026-11-28T15:23
 tags: [HOT DEAL, Gift ideas]
 status: published
-cover: auto
+cover: asset:images/cyber-monday-savings-with-rakuten.png
 description: Easy Cash Back on Things You're Already Buying
 ---
 
