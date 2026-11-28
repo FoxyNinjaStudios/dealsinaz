@@ -199,6 +199,6 @@
   },
   "favicon": "asset:images/hero-removebg-preview.png",
   "analytics": {
-    "src": "https://www.googletagmanager.com/gtm.js?id=GTM-KRSJB2WL&l=dataLayer"
+    "src": "https://www.googletagmanager.com/gtag/js?id=G-3DKX6WS0KP"
   }
 }
