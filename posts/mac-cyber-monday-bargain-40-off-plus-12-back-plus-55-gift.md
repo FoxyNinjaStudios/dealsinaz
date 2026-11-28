@@ -2,11 +2,13 @@
 slug: mac-cyber-monday-bargain-40-off-plus-12-back-plus-55-gift
 title: Mac Cyber Monday BARGAIN...40% off Plus 12% Back Plus $55 Gift!
 date: 2026-11-28T11:12
-tags: []
+tags: [HOT DEAL]
 status: published
 cover: auto
 description: Best Mac Sale of the Year
 ---
+
+![](asset:images/9e8780f885-628e45c9-3807-4397-bf47-06ceb948aa1b.png){.medium}
 
 If MAC Cosmetics is part of your daily makeup routine (it's my absolute favorite), TODAY is the day to stock up!
 
