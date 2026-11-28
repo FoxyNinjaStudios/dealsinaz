@@ -53,4 +53,4 @@ Happy shopping and happy saving!
 
 **Live Life Better for Less!**
 
-{.small} _Disclosure: I may receive a referral bonus when you sign up through my link and qualify. Cash back rates and bonus offers are subject to change, and exclusions apply. The savings example above is illustrative._
+{.small} _Alicia’s Deals may receive a small commission via affiliate links in this post. Please see my full disclosure_ [_here._](https://dealsinaz.com/about/)
