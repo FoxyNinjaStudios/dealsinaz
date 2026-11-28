@@ -2,6 +2,19 @@
   "version": 3,
   "posts": [
     {
+      "slug": "my-favorite-holiday-card-deal-is-back",
+      "title": "My Favorite Holiday Card Deal is Back!",
+      "date": "2026-11-28T14:44",
+      "tags": [
+        "happiness"
+      ],
+      "excerpt": "Holiday Card Bargain",
+      "cover": null,
+      "words": 341,
+      "status": "published",
+      "author": "Alicia Markham"
+    },
+    {
       "slug": "as-seen-on-3tv-get-ready-for-black-friday-and-save",
       "title": "My Favorite Black Friday Deals as Seen on 3TV...Including a $100 Gift Card for $60!",
       "date": "2026-11-22T20:47",
