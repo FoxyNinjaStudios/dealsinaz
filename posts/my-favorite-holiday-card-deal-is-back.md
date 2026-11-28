@@ -44,6 +44,6 @@ Beautiful holiday cards don't have to cost a fortune!
 
 [**Click here to snag this holiday card deal before it's gone!**](https://www.dpbolvw.net/click-4314883-15763027?url=https%3A%2F%2Fwww.groupon.com%2Fdeals%2Fphotoaffections-personalized-photo-cards%3FpromoApplied%3D1)
 
-Enjoy!
+{.small} Enjoy!
 
-{.small} _This post contains affiliate links. I may earn a small commission at no additional cost to you._
+{.small} _Alicia’s Deals may receive a small commission via affiliate links in this post. Please see my full disclosure_ [_here._](https://dealsinaz.com/about/)
