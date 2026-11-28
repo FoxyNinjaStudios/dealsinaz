@@ -4,7 +4,7 @@ title: My Favorite Holiday Card Deal is Back!
 date: 2026-11-28T14:44
 tags: [happiness]
 status: published
-cover: auto
+cover: asset:images/d74b256d12-e3b87246-bf7c-49c1-998d-601030becb99.png
 description: Holiday Card Bargain
 ---
 
