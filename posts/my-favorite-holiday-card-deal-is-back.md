@@ -44,4 +44,4 @@ Beautiful holiday cards don't have to cost a fortune!
 
 Enjoy!
 
-{.small} _This post contains affiliate links. I may earn a small commission at no additional cost to you._
+{.small} _This post contains affiliate links. I may earn a small commission at no additional cost to you._![](asset:images/d74b256d12-e3b87246-bf7c-49c1-998d-601030becb99.png){.medium}
