@@ -25,11 +25,11 @@ You're shopping at the same stores, buying the same things, and paying the same 
 If you're not familiar with how Rakuten works, here's all you have to do:
 
 - [Sign up for a FREE Rakuten account.](https://www.rakuten.com/r/ALICIA879?eeid=28187)
-- Before you buy anything online, check to see if the store offers cash back through Rakuten.
+- Before you buy anything online, check to see if the store offers [cash back through Rakuten](https://www.rakuten.com/r/ALICIA879?eeid=28187).
 - Click through to the store and shop just like you normally would.
 - Enjoy getting real money back on qualifying purchases!
 
-The beauty of this is that you can earn cash back ON TOP of eligible Cyber Monday sale prices.
+The beauty of this is that you can earn cash back ON TOP of eligible Cyber Monday (and extended Black Friday) sale prices. You also get to avoid the craziness at the mall (it was next to impossible to find a parking spot at Fashion Square yesterday).
 
 Let's say you're planning to spend $200 on Christmas gifts at stores offering 15% cash back. That's $30 back in your pocket. If you're also eligible for the $50 new member bonus, **that's $80 back on $200 worth of shopping you were going to do anyway!**
 
@@ -39,7 +39,7 @@ I've spent years looking for the best ways to save money, and my favorite deals 
 
 You don't have to spend hours clipping coupons, searching for promo codes (Rakuten provides those too), or jumping through hoops to save money. Sometimes the biggest difference comes from the simplest little habits.
 
-Checking Rakuten before I shop online is absolutely one of my favorites.
+[Checking Rakuten](https://www.rakuten.com/r/ALICIA879?eeid=28187) before I shop online is absolutely one of my favorites.
 
 [**Take a minute this weekend to get your FREE Rakuten account set up and take advantage of the $50 new member bonus before you start your Cyber Monday shopping!**](https://www.rakuten.com/r/ALICIA879?eeid=28187)
 
