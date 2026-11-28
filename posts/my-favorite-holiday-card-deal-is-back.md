@@ -8,6 +8,8 @@ cover: asset:images/d74b256d12-e3b87246-bf7c-49c1-998d-601030becb99.png
 description: Holiday Card Bargain
 ---
 
+![](asset:images/d74b256d12-e3b87246-bf7c-49c1-998d-601030becb99.png){.medium}
+
 Every year I shop around for holiday cards, and I keep coming back to this fantastic deal!
 
 Right now, you can get [**100 personalized holiday photo cards for just $31.99**](https://www.dpbolvw.net/click-4314883-15763027?url=https%3A%2F%2Fwww.groupon.com%2Fdeals%2Fphotoaffections-personalized-photo-cards%3FpromoApplied%3D1) **(only 32¢ per card!)** from [PhotoAffections through Groupon with promo code PERSONAL](https://www.dpbolvw.net/click-4314883-15763027?url=https%3A%2F%2Fwww.groupon.com%2Fdeals%2Fphotoaffections-personalized-photo-cards%3FpromoApplied%3D1).
@@ -44,4 +46,4 @@ Beautiful holiday cards don't have to cost a fortune!
 
 Enjoy!
 
-{.small} _This post contains affiliate links. I may earn a small commission at no additional cost to you._![](asset:images/d74b256d12-e3b87246-bf7c-49c1-998d-601030becb99.png){.medium}
+{.small} _This post contains affiliate links. I may earn a small commission at no additional cost to you._
