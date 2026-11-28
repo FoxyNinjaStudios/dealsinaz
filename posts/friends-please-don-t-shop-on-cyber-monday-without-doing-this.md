@@ -8,6 +8,8 @@ cover: asset:images/cyber-monday-savings-with-rakuten.png
 description: Easy Cash Back on Things You're Already Buying
 ---
 
+![](asset:images/cyber-monday-savings-with-rakuten.png){.medium}
+
 If you and I were sitting down having coffee and you told me you were planning to do any of your Christmas shopping online, this would be the first money-saving tip I'd share with you.
 
 And right now, there's an especially good reason to give it a try...
