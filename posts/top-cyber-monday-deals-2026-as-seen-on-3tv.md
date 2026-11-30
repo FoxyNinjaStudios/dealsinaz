@@ -1,6 +1,6 @@
 ---
 slug: top-cyber-monday-deals-2026-as-seen-on-3tv
-title: The BEST Cyber Monday Deals of 2026 (Some Are Even Better Than Black Friday!)
+title: As Seen on 3TV...The BEST Cyber Monday Deals of 2026 (Some Are Even Better Than Black Friday!)
 date: 2026-11-30T00:48
 tags: [HOT DEAL, Gift ideas, Amazon, Happiness, Target, Self Care, Holiday]
 status: published
