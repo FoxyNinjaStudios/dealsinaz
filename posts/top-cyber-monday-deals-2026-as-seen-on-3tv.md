@@ -20,6 +20,7 @@ If you're new to Rakuten, [sign up using my referral link to take advantage of t
 
 ## [**Amazon Cyber Monday Deals**](https://link.amazon/B07NzszVL)
 
+- [**Apple Air Tag- $18 (usually $29):**](https://link.amazon/B0cBvrawn) Perfect gift for anyone who has ever lost anything...perfect for keys, backpacks, luggage, purses, and more!
 - [**Sol de Janeiro Jet Set – $20.40 (usually $34):**](https://link.amazon/B05hPOy3o) A fun gift for anyone who loves to smell amazing and have smoother, firmer-looking skin. This is 40% off!
 - [**Apple Watch SE 3**](https://link.amazon/B0bHgu7k4) [**– $179 (usually $249):**](https://link.amazon/B0bHgu7k4) A fantastic way to get all of the everyday features you'd want in an Apple Watch without spending a fortune!
 - [**AncestryDNA Genetic Test Kit – $29 (usually $99)**](https://link.amazon/B06HZYGzD) **:** What a fun and interesting gift for someone who has everything! Give them the opportunity to learn more about their family history and where they came from.
