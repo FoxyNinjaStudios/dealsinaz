@@ -7,6 +7,8 @@ status: draft
 cover: auto
 ---
 
+![](asset:images/ad65584fd1-festive-cyber-monday-deals-in-arizona.png){.small}
+
 Happy Cyber Monday! If you still have Christmas shopping to do (or want to pick up a few things for yourself), there are some seriously incredible deals today!
 
 I've been going through the sales to find the deals that I think are actually worth getting excited about. Just because something is advertised as a Cyber Monday deal doesn't necessarily mean it's a great price!
