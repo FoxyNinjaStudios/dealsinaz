@@ -12,7 +12,7 @@ description: Holiday Card Bargain
 
 Every year I shop around for holiday cards, and I keep coming back to this fantastic deal!
 
-Right now, you can get [**100 personalized holiday photo cards for just $31.99**](https://www.dpbolvw.net/click-4314883-15763027?url=https%3A%2F%2Fwww.groupon.com%2Fdeals%2Fphotoaffections-personalized-photo-cards%3FpromoApplied%3D1) **(only 32¢ per card!)** from [PhotoAffections through Groupon with promo code PERSONAL](https://www.dpbolvw.net/click-4314883-15763027?url=https%3A%2F%2Fwww.groupon.com%2Fdeals%2Fphotoaffections-personalized-photo-cards%3FpromoApplied%3D1).
+Right now, you can get [**100 personalized holiday photo cards for just $31.99**](https://www.dpbolvw.net/click-4314883-15763027?url=https%3A%2F%2Fwww.groupon.com%2Fdeals%2Fphotoaffections-personalized-photo-cards%3FpromoApplied%3D1) **(only 32¢ per card!)** from [PhotoAffections through Groupon with promo code](https://www.dpbolvw.net/click-4314883-15763027?url=https%3A%2F%2Fwww.groupon.com%2Fdeals%2Fphotoaffections-personalized-photo-cards%3FpromoApplied%3D1) CYBER.
 
 These aren't just inexpensive holiday cards — they're beautiful cards that I'm genuinely excited to send to family and friends.
 
@@ -28,7 +28,7 @@ I ordered mine yesterday, and they've already shipped!
 
 ## Here's how to get the deal:
 
-1. [Head over to Groupon](https://www.dpbolvw.net/click-4314883-15763027?url=https%3A%2F%2Fwww.groupon.com%2Fdeals%2Fphotoaffections-personalized-photo-cards%3FpromoApplied%3D1), select the number of cards you'd like and use promo code **PERSONAL**.
+1. [Head over to Groupon](https://www.dpbolvw.net/click-4314883-15763027?url=https%3A%2F%2Fwww.groupon.com%2Fdeals%2Fphotoaffections-personalized-photo-cards%3FpromoApplied%3D1), select the number of cards you'd like and use promo code CYBER.
 2. Grab your redemption code and [head over to PhotoAffections](https://www.photoaffections.com/) to design your beautiful holiday cards.
 3. Apply your redemption code at checkout and wait for your cards to arrive!
 
