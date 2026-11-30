@@ -14,10 +14,6 @@ Happy Cyber Monday! If you still have Christmas shopping to do (or want to pick 
 
 I've been going through the sales to find the deals that I think are actually worth getting excited about. Just because something is advertised as a Cyber Monday deal doesn't necessarily mean it's a great price!
 
-**Before you do ANY online shopping today,** [**make sure you're using Rakuten**](https://www.rakuten.com/r/ALICIA879?eeid=28187)**.**
-
-If you're new to Rakuten, [sign up using my referral link to take advantage of the $50 new member bonus](https://www.rakuten.com/r/ALICIA879?eeid=28187) after meeting the qualifying purchase requirements. You'll love the cash back...as much as 20% this Cyber Monday!
-
 ## [**Amazon Cyber Monday Deals**](https://link.amazon/B07NzszVL)
 
 - [**Apple Air Tag- $18 (usually $29):**](https://link.amazon/B0cBvrawn) Perfect gift for anyone who has ever lost anything...perfect for keys, backpacks, luggage, purses, and more!
@@ -47,6 +43,10 @@ I'll be adding more deals as I find them throughout the day, so be sure to check
 Remember that prices can change and the best deals can sell out quickly.
 
 If you want the hottest bargains delivered straight to your inbox, [join the FREE Alicia’s Deals Weekly E-mail List here](https://visitor.r20.constantcontact.com/manage/optin?v=001CyJuaz4zra1zmFYOdYqf9JnIc5jn7Vr2o3mh4pfowSLKVZOumQjAgBYiOnCLqW1GVw4HplJ96yhS_3jzzBP5790xihD2F-ZMwThkSV4OZBZu3RYYm8-lvHV06mKV2Yp_PQijFTuZyqojMBnsrU1Sw0psWhBVH497). Please send your shopping bestie this post so we can all “live life better for less” together. For real-time deal updates, [follow Alicia’s Deals on Instagram](https://www.instagram.com/dealsinaz/), [“like” Alicia’s Deals on Facebook](https://www.facebook.com/dealsinaz), and [check back here](https://dealsinaz.com/) each day.
+
+**Before you do ANY online shopping today,** [**make sure you're using Rakuten**](https://www.rakuten.com/r/ALICIA879?eeid=28187)**.**
+
+If you're new to Rakuten, [sign up using my referral link to take advantage of the $50 new member bonus](https://www.rakuten.com/r/ALICIA879?eeid=28187) after meeting the qualifying purchase requirements. You'll love the cash back...as much as 20% this Cyber Monday!
 
 Happy shopping and saving!
 
