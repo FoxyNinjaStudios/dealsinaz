@@ -1,6 +1,6 @@
 ---
 slug: friends-please-don-t-shop-on-cyber-monday-without-doing-this
-title: Please Don't Shop on Cyber Monday Without Starting This Money Saving Habit (Plus Earn $50)!
+title: Please Don't Shop on Cyber Monday Without Starting This Money Saving Habit...Up to 20% BACK (Plus Earn $50)!
 date: 2026-11-28T15:23
 tags: [HOT DEAL, Gift ideas]
 status: published
@@ -12,7 +12,7 @@ description: Easy Cash Back on Things You're Already Buying
 
 If you and I were sitting down having coffee and you told me you were planning to do any of your Christmas shopping online, this would be the first money-saving tip I'd share with you.
 
-And right now, there's an especially good reason to give it a try...
+And right now, there's an especially good reason to give it a try...up to [20% back for Cyber Monday and a bonus](https://www.rakuten.com/r/ALICIA879?eeid=28187)...
 
 **If you're new to Rakuten,** [**sign up through this Alicia's Deals link and you can score a $50 bonus just for spending $50 on qualifying purchases!**](https://www.rakuten.com/r/ALICIA879?eeid=28187)
 
