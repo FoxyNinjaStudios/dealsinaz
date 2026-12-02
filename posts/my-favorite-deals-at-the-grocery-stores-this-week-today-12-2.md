@@ -26,7 +26,9 @@ Remember: [Albertsons](https://www.albertsons.com/foru-guest.html?CMPID=ps_alb_s
 
 [Head over here to score the Upside App](https://trk.shophermedia.net/click.track?CID=477628&AFID=302333&ADID=2622930&SID=) if you shop at Fry’s. I’ve saved as much as 15% off groceries at Fry’s and saved up to $15/ grocery trip through Upside. Today I have an offer for 1% back. Every Fry’s store I know of is on the list! There are also grocery stores in other states in case you’re traveling…you’ll get big cash back your first time using each one.
 
-**Albertsons/Safeway** (they have one joint ad): [Load coupons to your 4 U account](https://www.safeway.com/justforu-guest.html) to get deals like a dry pint of blueberries for $1.97, $1.27/each for Progresso Soup (first 8), Beef London Broil or Top Round Roast for $2.97/lb., $10 off your $75+ purchase December 4-6, and more.
+**Albertsons/Safeway** (they have one joint ad):
+
+[Load coupons to your 4 U account](https://www.safeway.com/justforu-guest.html) to get deals like a dry pint of blueberries for $1.97, $1.27/each for Progresso Soup (first 8), Beef London Broil or Top Round Roast for $2.97/lb., $10 off your $75+ purchase December 4-6, and more.
 
 Fresh 80% lean ground beef: $4.99/lb.
 
@@ -40,7 +42,9 @@ Dreyer's Ice Cream: $2.99/container
 
 Key limes: 20 for $1
 
-**Aldi:** Don't forget your bags and a quarter for a cart (you'll get it back when you return it).
+**Aldi:**
+
+Don't forget your bags and a quarter for a cart (you'll get it back when you return it).
 
 Blackberries: $1.49/6 oz. package
 
