@@ -8,7 +8,7 @@ cover: auto
 description: FREE Gift Idea!
 ---
 
-_Alicia’s Deals may receive a small commission via affiliate links in this post. Please see my full disclosure_ [_here._](https://dealsinaz.com/about/)
+{.small} _Alicia’s Deals may receive a small commission via affiliate links in this post. Please see my full disclosure_ [_here._](https://dealsinaz.com/about/)
 
 ![](asset:images/b261bf1fba-images-16-.jpg){.small}
 
