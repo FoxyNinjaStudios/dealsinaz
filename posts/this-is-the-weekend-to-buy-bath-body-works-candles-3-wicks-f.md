@@ -14,4 +14,6 @@ description: Candle Day at Bath and Body Works
 
 It's the perfect time to stock up on your favorite scents, pick up Christmas gifts, and grab a few extras for yourself!
 
+Sweater Weather is my favorite, what's yours?!
+
 {.small} _Alicia’s Deals may receive a small commission via affiliate links in this post. Please see my full disclosure_ [_here._](https://dealsinaz.com/about/)
