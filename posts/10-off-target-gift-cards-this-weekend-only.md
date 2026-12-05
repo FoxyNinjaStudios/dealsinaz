@@ -12,7 +12,7 @@ description: Target Gift Card Sale
 
 This weekend ONLY (12/5–12/6), [Target Circle members can score](https://trk.shophermedia.net/click.track?CID=443359&AFID=302333&SID=&url=https%3A%2F%2Fwww%2Etarget%2Ecom%2F) [**10% off Target GiftCards (up to $500 worth)**.](https://trk.shophermedia.net/click.track?CID=443359&AFID=302333&SID=&url=https%3A%2F%2Fwww%2Etarget%2Ecom%2F) That's up to $50 in savings!
 
-These make GREAT Christmas gifts, but don't forget to pick some up for yourself if you shop at Target throughout the year (I did!). Why not save 10% before you even start shopping?!
+These make GREAT Christmas gifts, but don't forget to pick some up for yourself if you shop at Target throughout the year (I did!). Why not save 10% before you even start shopping?! You could buy a gift card, add it to your account, and use it to buy gifts and save an extra 10% off before any extra discounts!
 
 [Head over here](https://trk.shophermedia.net/click.track?CID=443359&AFID=302333&SID=&url=https%3A%2F%2Fwww%2Etarget%2Ecom%2F) to take advantage of this deal!
 
