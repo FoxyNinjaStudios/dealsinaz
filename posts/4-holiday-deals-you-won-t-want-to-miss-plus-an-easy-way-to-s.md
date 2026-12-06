@@ -22,10 +22,6 @@ Target Circle members can [head over here to score 10% off up to $500 worth of T
 
 While these make wonderful gifts, a great way to take advantage of this deal is to buy gift cards for yourself and use them to do your remaining holiday shopping!
 
-Let's say you're shopping for the [Nintendo Switch 2 Mario Kart World Bundle, one of the hottest gifts this year. It's priced at around $500 just about everywhere](https://trk.shophermedia.net/click.track?CID=443359&AFID=302333&SID=&url=https%3A%2F%2Fwww%2Etarget%2Ecom%2Fp%2Fnintendo%2Dswitch%2D2%2Dmario%2Dkart%2Dworld%2Dbundle%2F%2D%2FA%2D1013129025). You could [buy a $500 Target GiftCard for $450 here,](https://trk.shophermedia.net/click.track?CID=443359&AFID=302333&SID=&url=https%3A%2F%2Fwww%2Etarget%2Ecom%2F) have it emailed to yourself, and then use it to [purchase the Nintendo here.](https://trk.shophermedia.net/click.track?CID=443359&AFID=302333&SID=&url=https%3A%2F%2Fwww%2Etarget%2Ecom%2Fp%2Fnintendo%2Dswitch%2D2%2Dmario%2Dkart%2Dworld%2Dbundle%2F%2D%2FA%2D1013129025)
-
-**That's an easy $50 in savings just for shopping a little smarter!**
-
 ### Bath & Body Works Annual Candle Day — $9.95 Three-Wick Candles!
 
 It's the most wonderful time of the year for Bath & Body Works candle lovers! [Through tonight, three-wick candles that regularly sell for $24.95 are just $9.95 each](https://www.bathandbodyworks.com/).
