@@ -6,7 +6,7 @@ tags: []
 status: scheduled
 cover: auto
 description: Albertsons, Aldi, Bashas', Fry's, Safeway, and Sprouts
-publish_at: 2026-12-09T12:00
+publish_at: 2026-12-09T10:47
 ---
 
 {.small} _Alicia’s Deals may receive a small commission via affiliate links in this post. Please see my full disclosure_ [_here._](https://dealsinaz.com/about/)
