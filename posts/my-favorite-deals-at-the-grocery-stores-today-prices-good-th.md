@@ -1,6 +1,6 @@
 ---
 slug: my-favorite-deals-at-the-grocery-stores-today-prices-good-th
-title: My Favorite Deals at the Grocery Stores Today (Prices Good Through 12/15)!
+title: My Favorite Deals at the Grocery Stores This Week (Prices Good Through 12/15)!
 date: 2026-12-09T10:22
 tags: [Deals in Arizona, Groceries]
 status: published
