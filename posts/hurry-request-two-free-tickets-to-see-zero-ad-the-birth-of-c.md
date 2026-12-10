@@ -1,7 +1,7 @@
 ---
 slug: hurry-request-two-free-tickets-to-see-zero-ad-the-birth-of-c
 title: "HURRY! Request Two FREE Tickets to See Zero AD: The Birth of Christ!"
-date: 2026-12-05T12:02
+date: 2026-12-09T12:02
 tags: [HOT DEAL, Free]
 status: published
 cover: auto
