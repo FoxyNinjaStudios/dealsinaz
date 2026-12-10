@@ -10,6 +10,8 @@ description: Free movie tickets
 
 ![](asset:images/be9995455f-download-1-.jpg){.small}
 
+Amazingly, this freebie is still working (through today 12/10 ONLY)!
+
 This freebie could run out at ANY MOMENT! [Rush over here](https://www.atomtickets.com/movies/zero-ad-the-birth-of-christ/380002), sign up for an Atom Tickets account, pick your two seats, and use code Atomzero to get two FREE tickets to see _Zero AD: The Birth of Christ_ in Theatres!
 
 This is good for showings December 10-13! Let me know if this works for you (it worked for me)!
