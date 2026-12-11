@@ -19,20 +19,6 @@
       "author": "Alicia Markham"
     },
     {
-      "slug": "hurry-request-two-free-tickets-to-see-zero-ad-the-birth-of-c",
-      "title": "HURRY! Request Two FREE Tickets to See Zero AD: The Birth of Christ!",
-      "date": "2026-12-09T12:02",
-      "tags": [
-        "HOT DEAL",
-        "Free"
-      ],
-      "excerpt": "Free movie tickets",
-      "cover": "asset:images/be9995455f-download-1-.jpg",
-      "words": 95,
-      "status": "published",
-      "author": "Alicia Markham"
-    },
-    {
       "slug": "my-favorite-holiday-card-deal-is-back",
       "title": "My Favorite Holiday Card Deal is Back!",
       "date": "2026-12-03T14:44",
@@ -42,6 +28,21 @@
       "excerpt": "Holiday Card Bargain",
       "cover": "asset:images/d74b256d12-e3b87246-bf7c-49c1-998d-601030becb99.png",
       "words": 343,
+      "status": "published",
+      "author": "Alicia Markham"
+    },
+    {
+      "slug": "hurry-request-two-free-tickets-to-see-zero-ad-the-birth-of-c",
+      "title": "HURRY! Request Two FREE Tickets to See Zero AD: The Birth of Christ!",
+      "date": "2026-12-03T12:02",
+      "tags": [
+        "HOT DEAL",
+        "Free",
+        "EXPIRED"
+      ],
+      "excerpt": "Free movie tickets",
+      "cover": "asset:images/be9995455f-download-1-.jpg",
+      "words": 95,
       "status": "published",
       "author": "Alicia Markham"
     },
