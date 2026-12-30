@@ -5,7 +5,7 @@ date: 2026-12-30T11:15
 tags: [Deals in Arizona, Groceries]
 status: published
 cover: auto
-description: groceries
+description: Grocery ad deals
 ---
 
 {.small} _Alicia’s Deals may receive a small commission via affiliate links in this post. Please see my full disclosure_ [_here._](https://dealsinaz.com/about/)
@@ -84,4 +84,4 @@ Sprouts in-house family-size red skinned mashed potatoes: $5.99/lb.
 
 Save $25 off a 3-tray appetizer party package ($99.99 instead of $124.97)
 
-Enjoy!
+Enjoy the deals!
